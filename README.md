@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Sadikcserymec077/LeetCode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Sadikcserymec077/LeetCode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sadikcserymec077/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Sadikcserymec077/LeetCode/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Sadikcserymec077/LeetCode/tree/master/1201-ugly-number-iii) |
@@ -617,4 +618,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Sadikcserymec077/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sadikcserymec077/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
